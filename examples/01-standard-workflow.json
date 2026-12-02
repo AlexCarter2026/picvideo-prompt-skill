@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "picvideo-prompt-skill",
+  "scenario": "Product Hero Still to 5-Second Slow Dolly-In Ad Clip",
+  "tool": "https://picvideo.net/image-to-video",
+  "methodology": "https://picvideo.net/methodology",
+  "input": {
+    "source": "skincare-bottle-studio.png",
+    "aspectRatio": "9:16",
+    "cameraMove": "slow-dolly-in",
+    "subjectMotion": "soft water ripples at base",
+    "durationSec": 5
+  },
+  "expectedQaOutcome": {
+    "labelLegibility": "locked",
+    "codec": "h264-yuv420p",
+    "fps": 24
+  }
+}

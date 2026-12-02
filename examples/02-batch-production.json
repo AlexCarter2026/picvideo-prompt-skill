@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "picvideo-prompt-skill",
+  "scenario": "Multi-Shot Storyboard (6 Keyframes -> 30s Reel)",
+  "tool": "https://picvideo.net/image-to-video",
+  "methodology": "https://picvideo.net/methodology",
+  "input": {
+    "keyframes": 6,
+    "clipDurationSec": 5,
+    "transitions": "hard-cut-on-beat",
+    "targetFps": 30
+  },
+  "expectedQaOutcome": {
+    "consistentColorTemp": true,
+    "faststartMp4": true
+  }
+}

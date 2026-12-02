@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "picvideo-prompt-skill",
+  "scenario": "Stabilizing Architectural Interior Pan Without Bending Lines",
+  "tool": "https://picvideo.net/image-to-video",
+  "methodology": "https://picvideo.net/methodology",
+  "input": {
+    "source": "modern-living-room.png",
+    "cameraMove": "slow-horizontal-slider-left",
+    "constraint": "keep vertical wall edges straight"
+  },
+  "expectedQaOutcome": {
+    "straightVerticals": true,
+    "zeroWallWarping": true
+  }
+}
